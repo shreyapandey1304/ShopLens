@@ -25,6 +25,9 @@ The project contains three tables:
 - DISTINCT
 - JOIN
 - Calculated Columns
+- GROUP BY
+- SUM()
+- Revenue Analysis
 
 ## Project Files
 - schema.sql – creates the database tables.
