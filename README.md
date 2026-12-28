@@ -1,7 +1,7 @@
 # ShopLens – E-commerce Sales Analytics
 
 ## Project Overview
-ShopLens is a beginner-level SQL project focused on analyzing e-commerce sales data using SQLite.
+ShopLens is an SQL-based e-commerce sales analytics project developed using SQLite. It demonstrates relational database design, data management, and SQL-based analysis of customer, product, and order data.
 
 ## Database
 The project contains three tables:
@@ -29,7 +29,7 @@ The project contains three tables:
 ## Project Files
 - schema.sql – creates the database tables.
 - seed.sql – inserts sample data.
-- queries.sql – contains 8 SQL analysis queries.
+- queries.sql – contains 10 SQL analysis queries.
 - shoplens.db – SQLite database.
 
 ## Tools Used
