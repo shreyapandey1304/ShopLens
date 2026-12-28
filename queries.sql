@@ -81,4 +81,12 @@ JOIN products
 ON orders.product_id = products.product_id;
 
 
-
+-- Q10: Calculate revenue by product category
+SELECT
+    products.category,
+    SUM(products.price * orders.quantity) AS category_revenue
+FROM orders
+JOIN products
+    ON orders.product_id = products.product_id
+GROUP BY products.category
+ORDER BY category_revenue DESC;
